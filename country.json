@@ -1,0 +1,420 @@
+{
+  "name": "Senegal",
+  "slug": "senegal",
+  "iso2": "SN",
+  "accent": "#00853F",
+  "capital": "Dakar",
+  "officialName": "Republic of Senegal",
+  "tagline": "Dakar desks for President Faye and Prime Minister Lo",
+  "population": "About 18 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "French",
+    "Wolof"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names President Bassirou Diomaye Faye and Prime Minister Ahmadou Al Aminou Lo",
+    "Uses the Dakar ministries for health, education, finance and interior",
+    "Routes by region, department and commune, from Dakar and Thiès to Saint-Louis and Ziguinchor"
+  ],
+  "priorityServices": [
+    "sante",
+    "education",
+    "finances",
+    "interieur",
+    "agriculture",
+    "infrastructure"
+  ],
+  "nationalFocus": "Commune counters under Prime Minister Ahmadou Al Aminou Lo, for health, school and tax papers.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Department",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Dakar",
+        "districts": [
+          {
+            "name": "Dakar",
+            "areas": [
+              "Plateau",
+              "Médina"
+            ]
+          },
+          {
+            "name": "Pikine",
+            "areas": [
+              "Pikine",
+              "Guédiawaye"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thiès",
+        "districts": [
+          {
+            "name": "Thiès",
+            "areas": [
+              "Thiès",
+              "Thiès Nord"
+            ]
+          },
+          {
+            "name": "Mbour",
+            "areas": [
+              "Mbour",
+              "Saly"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saint-Louis",
+        "districts": [
+          {
+            "name": "Saint-Louis",
+            "areas": [
+              "Saint-Louis",
+              "Sor"
+            ]
+          },
+          {
+            "name": "Dagana",
+            "areas": [
+              "Dagana",
+              "Richard-Toll"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ziguinchor",
+        "districts": [
+          {
+            "name": "Ziguinchor",
+            "areas": [
+              "Ziguinchor",
+              "Boutoute"
+            ]
+          },
+          {
+            "name": "Oussouye",
+            "areas": [
+              "Oussouye",
+              "Mlomp"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state. The Prime Minister leads the Government.",
+  "executive": "President Bassirou Diomaye Faye is head of state. Ahmadou Al Aminou Lo is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Senegal citizen desk for Prime Minister Ahmadou Al Aminou Lo's Government in Dakar, including the health ministry, national education, and the Ministry of Finance.",
+  "sources": [
+    "https://www.sec.gouv.sn/",
+    "https://en.wikipedia.org/wiki/Prime_Minister_of_Senegal"
+  ],
+  "ministries": [
+    {
+      "slug": "sante",
+      "name": "Ministère de la Santé et de l'Action sociale",
+      "icon": "HeartPulse",
+      "description": "The health and social-action ministry for district health centres, hospitals and the social-action referrals that start in a clinic.",
+      "services": [
+        {
+          "name": "District health-centre card",
+          "description": "Open a card at the district health centre for your commune."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the centre for a referral into a regional hospital."
+        },
+        {
+          "name": "Social-action referral",
+          "description": "Ask the clinic to refer a household to the social-action side."
+        }
+      ],
+      "commonIssues": [
+        "Card still held in another department",
+        "Referral has no centre stamp",
+        "Referral has no centre stamp"
+      ],
+      "documentTips": [
+        "Bring a birth extract or a national identity paper.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a district health card",
+          "steps": [
+            {
+              "title": "Name the commune",
+              "body": "Plateau and Pikine are different centres."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "A later commune visit asks for that slip."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministère de l'Éducation nationale",
+      "icon": "GraduationCap",
+      "description": "The national-education ministry for public schools and examinations in the regional academies.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Ask the inspection for a place in a public school."
+        },
+        {
+          "name": "Exam-registration check",
+          "description": "Check that a candidate is on the national-exam list."
+        },
+        {
+          "name": "School-leaving attestation",
+          "description": "Request the attestation a graduate needs."
+        }
+      ],
+      "commonIssues": [
+        "School says the commune is outside its sector",
+        "Candidate missing because the school sent the wrong commune",
+        "Attestation spelling differs from the birth extract"
+      ],
+      "documentTips": [
+        "The birth extract and the parent's identity are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a public-school place",
+          "steps": [
+            {
+              "title": "Start with the inspection",
+              "body": "A head teacher cannot confirm a place the inspection has not opened."
+            },
+            {
+              "title": "Quote the school",
+              "body": "A family name alone will not find the candidate."
+            },
+            {
+              "title": "Match the extract",
+              "body": "Employers compare the two spellings."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finances",
+      "name": "Ministère des Finances",
+      "icon": "Banknote",
+      "description": "The finance ministry for the tax offices that register businesses and issue clearances.",
+      "services": [
+        {
+          "name": "Tax-identification request",
+          "description": "Request the tax identifier a trader needs before invoicing."
+        },
+        {
+          "name": "Clearance request",
+          "description": "Request a clearance a public body has asked for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask the treasury for a copy of a receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Identifier refused because the commune of the shop is missing",
+        "Clearance older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the identity paper and the shop's commune.",
+        "Quote the tax identifier and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a tax identifier",
+          "steps": [
+            {
+              "title": "Name the shop commune",
+              "body": "A home commune and a shop commune are not the same if they differ."
+            },
+            {
+              "title": "Quote the identifier",
+              "body": "A shop name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interieur",
+      "name": "Ministère de l'Intérieur",
+      "icon": "Shield",
+      "description": "The interior ministry for territorial administration, the communes and the identity papers that start there.",
+      "services": [
+        {
+          "name": "Residence certificate",
+          "description": "Ask the commune for a residence certificate."
+        },
+        {
+          "name": "National-identity file",
+          "description": "Ask about a national-identity application lodged in the department."
+        },
+        {
+          "name": "Lost-document extract",
+          "description": "Request the police extract needed before a document is replaced."
+        }
+      ],
+      "commonIssues": [
+        "Certificate rejected by another ministry as too old",
+        "File missing the birth extract",
+        "Extract has no report number"
+      ],
+      "documentTips": [
+        "The certificate should state the commune and the date.",
+        "The birth extract has to be attached."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a residence certificate",
+          "steps": [
+            {
+              "title": "Use the commune of the house",
+              "body": "A certificate from a relative's commune is not accepted."
+            },
+            {
+              "title": "Attach the extract",
+              "body": "Interior will not open identity from a school card alone."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and finance desks both ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministère de l'Agriculture",
+      "icon": "Wheat",
+      "description": "The agriculture ministry for producer lists, groundnut and horticulture support, and livestock papers.",
+      "services": [
+        {
+          "name": "Producer listing",
+          "description": "List a holding with the departmental agriculture office."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a listed producer is on the current support roll."
+        },
+        {
+          "name": "Livestock-movement paper",
+          "description": "Obtain the paper required to move animals between departments."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only by a market name",
+        "Name missing after a commune move",
+        "Paper refused without a vaccination note"
+      ],
+      "documentTips": [
+        "Name the commune and the crop.",
+        "Quote the producer number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the commune",
+              "body": "Market day is not the holding."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new roll is not opened under a different spelling."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministère des Infrastructures",
+      "icon": "Bus",
+      "description": "The infrastructure ministry for roads, transport licences and public works in the regions.",
+      "services": [
+        {
+          "name": "Road-project status",
+          "description": "Ask which project covers a road between two communes."
+        },
+        {
+          "name": "Transport-operator licence",
+          "description": "Apply for a licence to carry passengers between named towns."
+        },
+        {
+          "name": "Water-connection status",
+          "description": "Check a water-connection request already filed."
+        }
+      ],
+      "commonIssues": [
+        "Local name does not match the project",
+        "Route still in a previous owner's name",
+        "Request missing the commune"
+      ],
+      "documentTips": [
+        "Give the two communes.",
+        "The application needs the identity paper and the vehicle list."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a road project",
+          "steps": [
+            {
+              "title": "Give both communes",
+              "body": "A market nickname is not the project."
+            },
+            {
+              "title": "Name both towns",
+              "body": "A licence that only says the region is returned."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A region name will not find one connection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
